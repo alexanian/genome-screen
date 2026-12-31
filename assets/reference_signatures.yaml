@@ -115,6 +115,8 @@ references:
       Complete, gapless human reference from the T2T consortium.
       Lengths are noticeably different from GRCh38 (chr1 ~248.4M vs 248.96M).
       chrY added in v2.0 from HG002.
+    total_contigs: 25
+    alt_contigs: 0
     primary_chromosomes:
       chr1:  {length: 248387328}
       chr22: {length: 51324926}
